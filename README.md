@@ -20,4 +20,4 @@ The goal is to leave a practical trail for future learners: what to read, how to
 
 ## Current Status
 
-The repository is just starting. The first step is to document the operating principles and then gradually add notes, logs, and examples from real learning work.
+The minimum research workflow is in place: operating principles, reusable templates, an initial planning log, and a first evidence-based reading note. The next session will compare HGCL with SGL to turn this one-paper artifact into a focused literature thread.
