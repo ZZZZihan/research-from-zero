@@ -1,4 +1,4 @@
-# Research From Zero
+# Zero to Research
 
 This repository documents a personal journey of learning how to do research from the ground up.
 
